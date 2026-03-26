@@ -231,7 +231,7 @@ class PvPGameEngine:
                                 "best_streak": max(user.best_streak, user.current_streak + 1)
                             })
 
-                    result = "🏆 النتائج:
+                    result = "🏆 النتائج":
 
 "
                     for j, p in enumerate(sorted_players):
