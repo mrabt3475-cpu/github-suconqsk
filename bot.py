@@ -231,14 +231,11 @@ class PvPGameEngine:
                                 "best_streak": max(user.best_streak, user.current_streak + 1)
                             })
 
-                    result = "🏆 النتائج"
+result = "🏆 النتائج:\n"
 
-"
-                    for j, p in enumerate(sorted_players):
-                        medal = ["🥇", "🥈", "🥉"][j] if j < 3 else "  "
-                        result += f"{medal} {p['name']}: {p['score']:.2f} نقطة
-"
-
+for j, p in enumerate(sorted_players):
+    medal = ["🥇", "🥈", "🥉"][j] if j < 3 else "  "
+    result += f"{medal} {p['name']}: {p['score']:.2f} نقطة\n"
                     result += f"
 🎉 الفائز: {winner['name']}!"
                     db.rooms = rooms
